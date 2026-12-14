@@ -1,89 +1,27 @@
-# Hi, I'm Mohammed Abdul Mannan 👋
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mannan-10"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=mannan-10&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=mannan-10&mode=dark&v=2026-11-11" width="100%" alt="Mohammed Abdul Mannan's repositories as an aquarium" />
+</picture></a>
 
-### Full-Stack Developer | Software Engineer
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
 
-📍 Hyderabad, India
-📧 **[my21298@gmail.com](mailto:my21298@gmail.com)**
-🔗 **LinkedIn:** https://www.linkedin.com/in/mohammed-abdul-mannan-ds
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-about?username=mannan-10&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-about?username=mannan-10&mode=dark&v=2026-11-11" width="100%" alt="About Mohammed Abdul Mannan: CSE (Data Science) Graduate | SDE Intern | Full-Stack &amp;amp; QA Automation Enthusiast | Building, testing and deploying web applications" />
+</picture>
 
----
+<a href="https://github.com/Mannan-10/skillforge-elearning-platform"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=mannan-10&i=0&r=skillforge-elearning-platform&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=mannan-10&i=0&r=skillforge-elearning-platform&mode=dark&v=2026-11-11" width="49%" alt="skillforge-elearning-platform: Full-stack e-learning platform with role-based dashboards, REST APIs, course management and batch enrollment workflows." /></picture></a> <a href="https://github.com/Mannan-10/smartshelf-ai"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-card?username=mannan-10&i=1&r=smartshelf-ai&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/aqua-card?username=mannan-10&i=1&r=smartshelf-ai&mode=dark&v=2026-11-11" width="49%" alt="smartshelf-ai: Retail inventory forecasting and expiry management platform for small shops and pharmacies." /></picture></a>
 
-## 👨‍💻 About Me
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-stack?username=mannan-10&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-stack?username=mannan-10&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook, TypeScript, JavaScript, CSS, HTML, Python" />
+</picture>
 
-I'm a Full-Stack Developer with experience building production-ready web applications using **Next.js, React, NestJS, Node.js, FastAPI, and PostgreSQL**.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-log?username=mannan-10&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-log?username=mannan-10&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-I completed my **Software Development Engineer (SDE) Internship** at **Intuitive Data Solutions (IDS)**, where I worked on enterprise web development and Playwright automation testing.
+<a href="https://github.com/mannan-10">GitHub</a>
 
-I'm currently seeking **Software Engineer**, **Full-Stack Developer**, and **Backend Developer** opportunities.
-
----
-
-## 🛠 Tech Stack
-
-**Languages:** Java, TypeScript, JavaScript, Python, SQL
-
-**Frontend:** React.js, Next.js, Tailwind CSS, HTML, CSS
-
-**Backend:** NestJS, Node.js, Express.js, FastAPI, REST APIs, JWT, RBAC
-
-**Databases:** PostgreSQL, MySQL, MongoDB
-
-**Testing & Tools:** Playwright, Jest, Supertest, Docker, Git, GitHub, Postman
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 SmartShelf AI
-
-AI-powered Inventory Management System built with Next.js, NestJS, FastAPI, PostgreSQL, Docker, and XGBoost.
-
-* JWT Authentication & Role-Based Access Control
-* Demand Forecasting using Machine Learning
-* 70+ Automated Tests
-* Production Deployment
-
-🔗 Repository: https://github.com/Mannan-10/SmartShelf-AI
-
----
-
-### 📘 SkillForge
-
-Full-Stack Learning Management System (LMS) built using React, Node.js, Express.js, and PostgreSQL.
-
-* Student, Instructor & Admin Dashboards
-* JWT Authentication
-* REST APIs
-* Google Meet Integration
-* Production Deployment
-
-🔗 Repository: https://github.com/Mannan-10/skillforge-elearning-platform
-
----
-
-### 🎵 Spotify Clone
-
-Full-stack MERN music streaming application with authentication and playlist management.
-
-🔗 Repository: https://github.com/Mannan-10/Spotify-clone
-
----
-
-## 🌱 Currently Learning
-
-* Data Structures & Algorithms
-* Java & Spring Boot
-* System Design
-* Cloud & DevOps
-
----
-
-## 📫 Connect
-
-* GitHub: https://github.com/Mannan-10
-* LinkedIn: https://www.linkedin.com/in/mohammed-abdul-mannan-ds
-* Email: [my21298@gmail.com](mailto:my21298@gmail.com)
-
----
-
-⭐ Always building practical software that solves real-world problems.
+<sub>Aquarium · fish are repos, seaweed is contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mannan-10">GitSkins</a></sub>
